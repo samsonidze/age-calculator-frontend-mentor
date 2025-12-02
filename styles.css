@@ -114,25 +114,23 @@ body {
 
 @media (max-width: 560px) {
   .main {
-    padding: 30px;
-    padding-right: 50px;
+    padding: 20px;
+    padding-right: 35px;
   }
 
   .inputs {
     gap: 20px;
-    padding-right: 30px;
+    padding-right: 5px;
   }
 
   .inputs input {
-    font-size: 20px;
+    font-size: 18px;
   }
   .inputs .arrow {
-    padding: 10px;
+    padding: 5px;
     bottom: -30%;
   }
   .bottom p {
     font-size: 45px;
-    font-weight: bold;
-    font-style: italic;
   }
 }
