@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&family=Great+Vibes&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Overpass:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Frontend Mentor | Age calculator app</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <div class="inputs">
+        <div class="day">
+          <p class="day-p">DAY</p>
+          <input type="number" placeholder="DD" id="day" />
+          <p class="error-msg" id="errorD">This field is required</p>
+          <p class="error-msg" id="dateError">Please input correct date</p>
+          <p class="error-msg" id="yearError">Date should be in the past</p>
+        </div>
+        <div class="month">
+          <p class="month-p">MONTH</p>
+          <input type="number" placeholder="MM" id="month" />
+          <p class="error-msg" id="errorM">This field is required</p>
+        </div>
+        <div class="year">
+          <p class="year-p">YEAR</p>
+          <input type="number" placeholder="YYYY" id="year" />
+          <p class="error-msg" id="errorY">This field is required</p>
+        </div>
+        <img class="arrow" src="assets/images/icon-arrow.svg" alt="" />
+      </div>
+      <div class="bottom">
+        <p class="years"><span id="yearSpan">- -</span>years</p>
+        <p class="months"><span id="monthSpan">- -</span>months</p>
+        <p class="days"><span id="daySpan">- -</span>days</p>
+      </div>
+    </div>
+    <!-- scripts -->
+    <script src="scripts.js"></script>
+  </body>
+</html>

@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: hsl(0, 0%, 94%);
+  font-family: "Poppins";
+}
+
+.main {
+  background-color: hsl(0, 100%, 100%);
+  padding: 40px;
+  padding-right: 100px;
+  border-radius: 30px;
+  border-bottom-right-radius: 50%;
+}
+
+.inputs {
+  display: flex;
+  gap: 30px;
+  border-bottom: 1px solid hsla(0, 0%, 50%, 0.477);
+  padding-bottom: 60px;
+  padding-right: 50px;
+  position: relative;
+}
+
+.inputs p {
+  letter-spacing: 1px;
+  font-weight: 500;
+  color: grey;
+  font-size: 15px;
+}
+
+.inputs input {
+  text-align: center;
+  width: 90px;
+  height: 40px;
+  font-size: 22px;
+  font-weight: bold;
+  border-radius: 5px;
+  border: 1px solid grey;
+}
+
+.inputs .arrow {
+  background-color: hsl(259, 100%, 65%);
+  border-radius: 100%;
+  padding: 15px;
+  position: absolute;
+  bottom: -35%;
+  right: 0;
+  transition: 1s;
+  cursor: pointer;
+}
+
+.inputs .arrow:hover {
+  background-color: hsl(0, 0%, 0%);
+}
+
+.bottom {
+  margin-top: 40px;
+}
+
+.bottom p {
+  font-size: 64px;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.bottom p span {
+  color: hsl(259, 100%, 65%);
+  margin-right: 8px;
+}
+
+.inputs input.input-error {
+  border: 1px solid red;
+}
+
+.inputs .error-p {
+  color: red;
+}
+
+.inputs .error-msg {
+  color: red;
+  font-size: 10px;
+  font-style: italic;
+  font-weight: 300;
+  margin-top: 5px;
+  position: absolute;
+  display: none;
+  letter-spacing: 0;
+}
+
+.inputs .d {
+  display: block;
+}
+
+.inputs .y {
+  display: block;
+}
+
+.inputs .m {
+  display: block;
+}
+
+.inputs .error-msg.show {
+  display: block;
+}
+
+@media (max-width: 560px) {
+  .main {
+    padding: 30px;
+    padding-right: 50px;
+  }
+
+  .inputs {
+    gap: 20px;
+    padding-right: 30px;
+  }
+
+  .inputs input {
+    font-size: 20px;
+  }
+  .inputs .arrow {
+    padding: 10px;
+    bottom: -30%;
+  }
+  .bottom p {
+    font-size: 45px;
+    font-weight: bold;
+    font-style: italic;
+  }
+}
